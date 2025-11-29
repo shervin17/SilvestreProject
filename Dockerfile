@@ -16,4 +16,6 @@ RUN ./mvnw clean package -DskipTests
 EXPOSE 8080
 
 # Run the app (Render provides the PORT env var automatically)
-CMD ["sh", "-c", "java -jar target/*.jar"]
+# CMD ["sh", "-c", "java -jar target/*.jar"]
+
+CMD ["sh", "-c", "java -jar target/*.jar --server.port=${PORT}"]
